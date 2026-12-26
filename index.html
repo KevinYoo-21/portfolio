@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kevin Yoo portfolio</title>
+<meta name="description" content="Kevin Yoo, mechanical engineering student at Queen's University. Robotics, mechanical design and research projects with interactive 3D models.">
+<meta property="og:title" content="Kevin Yoo portfolio">
+<meta property="og:description" content="Kevin Yoo, mechanical engineering student at Queen's University. Robotics, mechanical design and research projects with interactive 3D models.">
+<meta property="og:image" content="https://kevinyoo.xyz/photos/main.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ff6a2b'/%3E%3Cpath d='M11 7v18M22 7l-10 9.500L22.500 25' fill='none' stroke='%230b0c0e' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0b0c0e;--panel:#111216;--card:#191a1e;--line:#2c2e34;--ink:#f5f5f3;--soft:#b3b5bb;--hot:#ff6a2b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:71px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,figure{margin:0}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.08;letter-spacing:-.03em}
+h2{font-size:clamp(34px,4.4vw,52px)}
+h2 small{font:500 clamp(17px,1.7vw,21px)/1 "DM Sans",system-ui,sans-serif;letter-spacing:0;color:var(--soft);white-space:nowrap;margin-left:6px}
+h1 i,h2 i{color:var(--hot);font-style:normal}
+a{color:inherit}
+.wrap{width:min(1240px,100% - clamp(32px,9vw,140px));margin-inline:auto}
+.mono{font:13px/1.5 "DM Mono",ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase}
+section{border-top:1px solid var(--line);padding-block:clamp(56px,8vw,100px)}
+:focus-visible{outline:2px solid var(--hot);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:#0b0c0ef2;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:72px}
+.brand{display:flex;align-items:baseline;gap:12px;text-decoration:none;font:700 21px "Space Grotesk",sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.brand span{font:500 16px "DM Sans",sans-serif;letter-spacing:0;color:var(--hot)}
+nav{display:flex;gap:clamp(14px,3vw,40px)}
+nav a{padding:12px 0;text-decoration:none;color:var(--soft);border-bottom:2px solid transparent}
+nav a:hover{color:var(--ink)}
+nav a.on{color:var(--ink);border-color:var(--hot)}
+@media(max-width:720px){html{scroll-padding-top:98px}header .wrap{flex-direction:column;align-items:stretch;gap:0;padding-top:12px}nav{justify-content:space-between;gap:8px}nav a{font-size:clamp(14px,4vw,16px)}}
+</style>
+<header><div class="wrap">
+  <a class="brand" href="#home">Kevin Yoo <span>Portfolio</span></a>
+  <nav aria-label="Sections"><a href="#home" class="on">Home</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#awards">Awards</a><a href="#education">Education</a></nav>
+</div></header>
+
+<main>
+<style>
+#home{border:0;padding-block:clamp(36px,6vw,76px);background:radial-gradient(ellipse at 78% 45%,#2a2b31 0,#17181c 42%,var(--bg) 78%)}
+#home .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,5vw,72px);align-items:center}
+h1{font-size:clamp(56px,9vw,116px);letter-spacing:-.055em;line-height:.95}
+.deg{margin:clamp(24px,3vw,38px) 0 0;padding-left:20px;border-left:2px solid var(--hot)}
+.deg b{display:block;font:500 clamp(20px,2.1vw,25px)/1.3 "Space Grotesk",sans-serif;letter-spacing:-.015em}
+.deg p{color:var(--soft);margin-top:12px;display:flex;align-items:center;gap:14px}
+.deg img{flex:none;display:block;width:auto;height:50px}
+.links{display:flex;flex-wrap:wrap;gap:6px 30px;margin-top:clamp(20px,2.4vw,30px)}
+.links a{display:flex;align-items:center;gap:10px;min-height:44px;color:var(--ink);font-size:18px;text-decoration:none}
+.links span{border-bottom:1px solid #6b6d75;padding-bottom:2px}.links svg{width:20px;color:#d9dadd}
+.links a:hover,.links a:hover svg{color:var(--hot)}.links a:hover span{border-color:var(--hot)}
+.me{position:relative;justify-self:end;width:min(640px,100%)}
+.me img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.me::before{content:"";position:absolute;inset:-14px;border-radius:22px;pointer-events:none;background:linear-gradient(var(--hot),var(--hot)) 0 0/46px 2px,linear-gradient(var(--hot),var(--hot)) 0 0/2px 46px,linear-gradient(var(--hot),var(--hot)) 100% 100%/46px 2px,linear-gradient(var(--hot),var(--hot)) 100% 100%/2px 46px;background-repeat:no-repeat;border-radius:0}
+@media(max-width:720px){#home .wrap{grid-template-columns:minmax(0,1fr)}.me{grid-row:1;justify-self:center;width:calc(100% - 28px);margin:14px 0}}
+</style>
+<section id="home"><div class="wrap">
+  <div>
+    <h1>Kevin<br>Yoo<i>.</i></h1>
+    <div class="deg"><b>Bachelor of Applied Science (BASc), Mechanical Engineering</b><p><img src="photos/queens-crest.png" width="108" height="140" alt="Queen's University coat of arms"><span>Queen's University, Kingston, ON<br>2024 – 2028</span></p></div>
+    <p class="links"><a href="mailto:24hm@queensu.ca"><span>Email</span><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="currentColor"/><path d="M5.500 7.500h13v9h-13zM5.500 8l6.500 5 6.500-5" fill="none" stroke="#0b0c0e" stroke-width="2" stroke-linejoin="round"/></svg></a><a href="https://www.linkedin.com/in/kevin--yoo" target="_blank" rel="noopener"><span>LinkedIn</span><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="currentColor"/><circle cx="12" cy="9" r="3.400" fill="#0b0c0e"/><path d="M5.500 19c.4-3.600 3-5.200 6.500-5.200s6.100 1.600 6.500 5.200z" fill="#0b0c0e"/></svg></a></p>
+  </div>
+  <figure class="me">
+    <img src="photos/main.jpg" width="906" height="755" alt="Kevin Yoo and a teammate standing on a lake dock, holding the BlueROV2 between them">
+  </figure>
+</div></section>
+
+<style>
+#experience{background:var(--panel)}
+.jobs>.flat{grid-template-columns:56px minmax(0,1fr)}
+.jobs>.ra{grid-template-columns:56px minmax(0,1fr) auto}
+.ra .body{grid-column:1/-1;padding:0 0 4px}
+.jobs{margin-top:36px;display:grid;gap:26px;position:relative}
+.jobs::before{content:"";position:absolute;left:50px;top:0;bottom:0;width:1px;background:var(--line)}
+.flat{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.flat{display:grid;grid-template-columns:56px minmax(0,1fr) auto 24px;gap:20px;align-items:center;padding:22px;list-style:none;border-radius:12px}
+.ico{display:block;width:56px;height:56px;border-radius:10px;background:#fff}
+.flat h3{font-size:clamp(19px,1.9vw,23px);line-height:1.25}
+.flat p,.when{color:var(--soft);font-size:16px}
+.body{padding:4px 22px 26px;display:grid;gap:30px}
+.job{display:grid;grid-template-columns:min(41%,280px) minmax(0,1fr);gap:clamp(20px,3vw,32px);align-items:center;border-top:1px solid var(--line);padding-top:26px}
+.job img{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+.course{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 24px;align-items:baseline;border-top:1px solid var(--line);padding-top:20px}
+.course h4{margin-bottom:0}.course .pts{grid-column:1/-1}
+.job img.wide{aspect-ratio:3/2}
+.job h4{margin-bottom:12px}
+.job h4,.course h4{margin-block-start:0;font:700 19px/1.35 "Space Grotesk",sans-serif;letter-spacing:-.01em}
+ul.pts{padding-left:20px;display:grid;gap:9px;color:#d5d6da}
+.pts li{text-wrap:pretty}
+.pts li::marker{color:var(--hot)}
+@media(max-width:720px){.jobs>.flat{grid-template-columns:44px minmax(0,1fr)}.ra>.when{grid-column:2;margin-top:-10px}.flat{grid-template-columns:44px minmax(0,1fr) 22px;gap:14px;padding:16px}.ico{width:44px;height:44px;align-self:start}.course{grid-template-columns:minmax(0,1fr);gap:6px}.course .pts{margin-top:4px}.job{grid-template-columns:minmax(0,1fr)}.body{padding-inline:16px}.jobs::before{left:37px}}
+</style>
+<section id="experience"><div class="wrap">
+  <h2>Experience<i>.</i></h2>
+  <div class="jobs">
+    <div class="flat ra">
+        <img class="ico" src="photos/ingenuity.png" width="56" height="56" alt="Ingenuity Labs logo">
+        <div><h3>Undergraduate Research Assistant</h3><p>Ingenuity Labs, Queen's University (Supervised by Dr. Xian Wang)</p></div>
+        <span class="when">May 2026 – December 2026</span>
+      <div class="body">
+        <div class="job">
+          <img src="photos/rov.jpg" width="1070" height="856" loading="lazy" alt="The BlueROV2 with the added delivery system, pumping water into a tub during a bench test">
+          <div><h4>Nanobubble-Delivery BlueROV2 for Invasive Mussel Control</h4>
+          <ul class="pts"><li>Designed and manufactured an underwater delivery system whose pump never stalls at depth</li><li>Built the pump's driver circuit, with PWM power control and on/off control from a Jetson</li><li>Validated in a lake trial: dissolved oxygen rose 1.5% within 3.3 min of release</li></ul></div>
+        </div>
+        <div class="job">
+          <img src="photos/vest.jpg" width="980" height="784" loading="lazy" alt="The wearable sensor array, hinged orange panels held against the chest">
+          <div><h4>6D State Estimation of a Magnetic Capsule for Robotic Endoscopy</h4>
+          <ul class="pts"><li>Designed a wearable 20-sensor Hall-effect array to track a capsule for GI cancer screening</li><li>Wrote the C++ kinematics model; fixing an axis-mapping bug cut error from 93 mm to 12 mm</li><li>Localized a magnet to 14 mm mean error at ~80 mm range, and 22 mm across 5 positions</li></ul></div>
+        </div>
+      </div>
+    </div>
+    <div class="flat ra">
+        <img class="ico" src="photos/qlet.png" width="56" height="56" alt="Queen's Lunar Exploration Team logo">
+        <div><h3>Systems Engineering Lead, Remote-Controlled Division</h3><p>Queen's Lunar Exploration Team (QLET)</p></div>
+        <span class="when">September 2026 – Present</span>
+      <div class="body">
+        <div class="job">
+          <img class="wide" src="photos/qlet-team.jpg" width="750" height="500" loading="lazy" alt="Nine members of the Queen's Lunar Exploration Team in front of a screen showing their Design Report Presentation">
+          <ul class="pts"><li>Lead the sub-team building a remote-controlled rover for NASA's Human Exploration Rover Challenge 2027</li><li>Coordinate the mechanical and electrical teams from design through testing, so their work fits together as one rover</li><li>Mapped all 22 connections between the rover's subsystems, so each team knows what its parts must work with</li><li>Wrote the five-stage assembly and test plan and the mass budget (17.7 kg predicted vs. NASA's 27.2 kg limit)</li></ul>
+        </div>
+      </div>
+    </div>
+    <div class="flat">
+      <img class="ico" src="photos/queens.png" width="56" height="56" alt="Queen's University coat of arms">
+      <div><h3>Teaching Assistant</h3><p>Queen's University</p></div>
+      <div class="course"><h4>MECH 210: Electronic Circuits and Motors for Mechatronics</h4><span class="when">January 2027 – Present</span></div>
+      <div class="course"><h4>MECH 217: Measurements in Mechatronics</h4><span class="when">September 2026 – December 2026</span>
+        <ul class="pts"><li>Ran two weekly lab sections for 100+ students, debugging wiring, sensors, and Arduino code</li></ul></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.grid{margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:34px 24px}
+.card{display:block;width:100%;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.stage{position:relative;display:block;aspect-ratio:1/1;max-height:620px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#3a3c43 0,#212227 48%,#141518 100%)}
+.card:hover .stage{border-color:var(--hot)}
+.spins{user-select:none;-webkit-user-select:none}.spins .stage{cursor:grab;touch-action:pan-y}.spins:active .stage{cursor:grabbing}
+.stage canvas{position:absolute;inset:0;width:100%!important;height:100%!important;display:block}
+.stage>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:92% 50%}
+.tag{position:absolute;right:16px;top:16px;z-index:1;display:flex;align-items:center;gap:8px;padding:7px 14px;border:1px solid #44464d;border-radius:99px;background:#0b0c0ecc}
+.tag svg{width:17px}
+.load{position:absolute;inset:auto 0 24px;text-align:center;color:var(--soft);font-size:15px}
+.cap{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:18px 4px 0}
+.cap .mono{color:var(--hot);display:block}
+.cap b{font:700 clamp(20px,2vw,26px)/1.25 "Space Grotesk",sans-serif;letter-spacing:-.02em}
+.cap svg{width:26px;flex:none;color:var(--soft)}
+dialog{width:min(1180px,100% - 24px);max-height:calc(100dvh - 24px);padding:0;border:1px solid #44464d;border-radius:16px;background:var(--panel);color:var(--ink);overflow:auto}
+dialog::backdrop{background:#000c}
+.pop{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
+.view{position:relative}
+.tabs{display:flex;justify-content:center;gap:12px;padding:14px 18px 16px;border-top:1px solid var(--line)}
+.tabs:empty,.view:has(.tabs:empty) .go{display:none}
+.tabs button{flex:0 1 112px;min-width:0;padding:0;border:0;background:none;color:var(--soft);font:inherit;font-size:15px;line-height:1.3;cursor:pointer}
+.tabs .pic{position:relative;display:block;margin-bottom:7px;border:2px solid var(--line);border-radius:9px;overflow:hidden}
+.tabs img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;opacity:.62;transition:opacity .2s}
+.tabs .pic svg{position:absolute;inset:0;margin:auto;width:30px;padding:7px;border-radius:50%;background:#0b0c0ecc;color:#fff}
+.tabs button:hover{color:var(--ink)}.tabs button:hover img,.tabs [aria-selected=true] img{opacity:1}
+.tabs [aria-selected=true]{color:var(--ink);font-weight:700}.tabs [aria-selected=true] .pic{border-color:var(--hot)}
+.seg{position:absolute;left:50%;top:14px;translate:-50%;z-index:1;display:flex;gap:4px;padding:4px;border:1px solid #44464d;border-radius:11px;background:#0b0c0ecc}
+.seg button{min-height:40px;padding:0 18px;border:0;border-radius:7px;background:none;color:var(--ink);font:inherit;font-size:16px;cursor:pointer}
+.seg button:hover{color:var(--hot)}.seg [aria-pressed=true],.seg [aria-pressed=true]:hover{background:var(--hot);color:#16100c;font-weight:700}
+.drag{color:var(--soft);font-size:16px}.ctl [hidden]{display:none}
+.seg button{display:flex;align-items:center;gap:9px;white-space:nowrap}.seg svg{width:17px;flex:none}
+dialog.full{inset:0;margin:0;width:100%;max-width:none;height:100dvh;max-height:none;border:0;border-radius:0}
+.full .pop{display:block}.full .info,.full .tabs,.full .go.go{display:none}
+.full .view{background:var(--panel)}.full .slide{min-height:0}.full .pop .stage{height:100dvh;max-height:none}
+.full .ctl{position:absolute;left:50%;bottom:26px;translate:-50%;flex-wrap:nowrap;width:max-content;max-width:calc(100% - 24px);padding:8px 20px 8px 8px;gap:10px;border:1px solid #44464d;border-radius:99px;background:#0b0c0ee6}
+.full .ctl label{flex:none;width:min(330px,100vw - 156px)}
+#pct{min-width:4ch;text-align:right;font-variant-numeric:tabular-nums}
+.reel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.reel::-webkit-scrollbar{display:none}
+.slide{position:relative;flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;background:radial-gradient(ellipse at 50% 42%,#2b2d33 0,#1a1b1f 55%,#121316 100%)}
+.slide{min-height:calc(min(600px,61dvh) + 69px)}
+.slide[hidden]{display:none}
+.slide>video,.slide>img,.sheet{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.sheet{inset:0 1px;width:calc(100% - 2px);display:block;padding:0;border:0;background:none;overflow:auto;cursor:zoom-in;overscroll-behavior:contain}
+.sheet img{display:block;width:100%;height:100%;object-fit:contain}
+.sheet.in{cursor:zoom-out}.sheet.in img{width:1289px;max-width:none;height:auto}
+.hint{position:absolute;left:50%;bottom:14px;translate:-50%;padding:6px 14px;border-radius:99px;background:#0b0c0ecc;color:var(--soft);font-size:14px;pointer-events:none;white-space:nowrap}
+.sheet.in+.hint{display:none}
+.go{position:absolute;top:calc(min(600px,61dvh)/2 - 22px);width:44px;height:44px;display:grid;place-items:center;border:1px solid #44464d;border-radius:50%;background:#0b0c0ecc;color:var(--ink);cursor:pointer}
+.go:hover{border-color:var(--hot);color:var(--hot)}.go:disabled{visibility:hidden}
+.go svg{width:20px}#b-prev{left:14px}#b-next{right:14px}
+.pop .stage{aspect-ratio:auto;height:min(600px,61dvh);border:0;border-radius:0;touch-action:pan-y;cursor:grab}
+.pop .stage:active{cursor:grabbing}
+.ctl{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding:12px 18px;border-top:1px solid var(--line)}
+.ctl button,.x{width:44px;height:44px;display:grid;place-items:center;border:1px solid #44464d;border-radius:50%;background:none;color:var(--ink);cursor:pointer}
+.ctl button:hover,.x:hover{border-color:var(--hot);color:var(--hot)}
+.ctl svg,.x svg{width:19px}
+.ctl label{height:44px;flex:1 1 150px;min-width:0;display:flex;align-items:center;gap:14px;white-space:nowrap;font-size:16px}
+input[type=range]{flex:1;min-width:0;min-height:44px;accent-color:var(--hot);cursor:pointer}
+.info [hidden]{display:none}.about{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.info{padding:26px clamp(20px,3vw,34px) 34px;display:flex;flex-direction:column;gap:18px}
+.x{align-self:end}
+.info h3{font-size:clamp(25px,2.6vw,33px)}
+.info .mono{color:var(--hot)}
+.info .soft{color:var(--soft)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
+.tags li{border:1px solid #44464d;border-radius:6px;padding:4px 11px;font-size:15px}
+@media(max-width:820px){.pop{grid-template-columns:minmax(0,1fr)}.pop .stage{height:44dvh}.slide{min-height:calc(44dvh + 69px)}.view .go{display:none}.ctl{padding:12px;gap:8px}.ctl label{gap:8px}.tabs{gap:9px;padding:12px 12px 14px}.tabs button{font-size:14px}.seg{left:12px;top:12px;translate:none}.seg button{padding:0 14px}#b-full span{display:none}.x{position:absolute;right:12px;top:12px;z-index:2;background:#0b0c0ecc}.info{padding-top:20px}}
+</style>
+<section id="projects"><div class="wrap">
+  <h2>Projects<i>.</i> <small>(Click one!)</small></h2>
+  <div class="grid">
+    <button class="card" data-model="arm" aria-haspopup="dialog" aria-label="Open Wirelessly Teleoperated 6-DOF Robotic Arm">
+      <span class="stage"><span class="tag mono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="12" rx="10" ry="4.5"/><path d="M12 2v20M9 19l3 3 3-3"/></svg>360°</span><span class="load">Loading the 3D model</span></span>
+      <span class="cap"><span><span class="mono">Robotics</span><b>Wirelessly Teleoperated <span style="white-space:nowrap">6-DOF</span> Robotic Arm</b></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+    </button>
+    <button class="card" data-model="gearbox" aria-haspopup="dialog" aria-label="Open Two-Stage Planetary Gearbox">
+      <span class="stage"><span class="tag mono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="12" rx="10" ry="4.5"/><path d="M12 2v20M9 19l3 3 3-3"/></svg>360°</span><span class="load">Loading the 3D model</span></span>
+      <span class="cap"><span><span class="mono">Mechanisms</span><b>Two-Stage Planetary Gearbox</b></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+    </button>
+    <button class="card" data-model="rover" aria-haspopup="dialog" aria-label="Open NASA Ottawa Hardware Hackathon">
+      <span class="stage"><span class="tag mono">3rd Place</span><video src="media/rover-demo.mp4" poster="media/rover-demo.jpg" muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video></span>
+      <span class="cap"><span><span class="mono">Hackathon</span><b>NASA Ottawa Hardware Hackathon</b></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+    </button>
+  </div>
+</div></section>
+
+<style>
+#awards{background:var(--panel)}
+.wins{margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:24px}
+.win{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.win img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.win div{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:22px clamp(18px,2vw,28px) 26px}
+.win .mono{color:var(--hot)}
+.win h3{font-size:clamp(21px,2.1vw,27px)}
+.win p{color:#d5d6da}.win .soft{color:var(--soft);font-size:16px}
+.win a{color:var(--hot);font-weight:700;padding:6px 0;text-underline-offset:4px}
+.edu{margin-top:36px;display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:4px 20px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:clamp(20px,3vw,34px)}
+.edu h3{font-size:clamp(23px,2.5vw,31px)}
+.edu>.ico{grid-row:1/3}.edu>p{color:var(--soft)}
+.edu ul{grid-column:1/-1;margin-top:14px}
+footer{border-top:1px solid var(--line);background:var(--panel);padding-block:clamp(44px,6vw,76px)}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px 48px}
+.reach{display:flex;flex-wrap:wrap;gap:16px}
+.reach a{display:flex;align-items:center;gap:16px;padding:16px 24px 16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);text-decoration:none}
+@media(max-width:720px){.reach,.reach a{width:100%}}
+.reach a:hover{border-color:var(--hot)}
+.reach svg{width:26px;flex:none;color:var(--hot)}
+.reach small{display:block;color:var(--soft);font-size:15px}.reach b{font-weight:500;overflow-wrap:anywhere}
+@media(max-width:720px){.edu{grid-template-columns:44px minmax(0,1fr);gap:4px 14px}.edu>.ico{grid-row:1/5}}
+</style>
+<section id="awards"><div class="wrap">
+  <h2>Awards &amp; Honours<i>.</i></h2>
+  <div class="wins">
+    <article class="win"><img src="photos/award-sinclair.jpg" width="1280" height="853" loading="lazy" alt="Kevin Yoo with the two other Best Flash Talk recipients at the Sinclair Cancer Research Institute retreat">
+      <div><span class="mono">Award</span><h3>Best Flash Talk Award</h3><p class="soft">Sinclair Cancer Research Institute, August 2026</p>
+      <p>Selected as one of three recipients of the Best Flash Talk Award at the SCRI Research Retreat for a summer research project on “6D State Estimation of a Magnetic Capsule for Robotic Endoscopy.”</p>
+      <a href="https://scri.queensu.ca/news/research-news/25-years-institute-bringing-researchers-trainees-and-community-together">Read the article</a></div></article>
+    <article class="win"><img src="photos/sommers.jpg" width="810" height="540" loading="lazy" alt="Kevin Yoo presenting at a Waterloo Engineering podium beside a slide about a magnetic capsule">
+      <div><span class="mono">Presentation</span><h3>SOMMeRS Presentation</h3><p class="soft">University of Waterloo, August 2026</p>
+      <p>Presented summer research at the Southern Ontario Microrobotics in Medicine Research Symposium, hosted at the University of Waterloo.</p></div></article>
+  </div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <h2>Education<i>.</i></h2>
+  <div class="edu">
+    <img class="ico" src="photos/queens.png" width="56" height="56" loading="lazy" alt="Queen's University coat of arms">
+    <h3>Queen's University</h3><p>2024 – 2028</p>
+    <p>Bachelor of Applied Science (BASc), Mechanical Engineering</p><p>Kingston, ON</p>
+    <ul class="pts"><li>Dean's Scholar, 2025–26</li><li>$23,000 John and Daisy Francis Buck Entrance Scholarship (maintained)</li></ul>
+  </div>
+</div></section>
+</main>
+<footer id="connect"><div class="wrap">
+  <h2>Let's connect<i>.</i></h2>
+  <div class="reach">
+    <a href="mailto:24hm@queensu.ca"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7.5l8 6 8-6"/></svg><span><small>Email</small><b>24hm@queensu.ca</b></span></a>
+    <a href="https://www.linkedin.com/in/kevin--yoo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.6-4 3.700-6 7.500-6s6.900 2 7.500 6"/></svg><b>LinkedIn</b></a>
+  </div>
+</div></footer>
+
+<dialog id="pop">
+  <div class="pop">
+    <div class="view" id="view">
+      <!-- One .slide per view, in order. data-for names the project it belongs to; data-tab is the label on its tab, data-pic the picture (photos/thumbs/<project>-<pic>.jpg). -->
+      <div class="reel" id="reel" tabindex="-1">
+      <div class="slide" data-for="arm gearbox" data-tab="3D model" data-pic="3d">
+      <div class="stage" id="big" tabindex="0" role="group" aria-label="3D model. Drag or use the left and right arrow keys to rotate it."></div>
+      <div class="seg" role="group" aria-label="How the model is shown"><button id="b-solid" aria-pressed="true">Solid</button><button id="b-apart" aria-pressed="false">Exploded</button><button id="b-full" aria-label="Full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/></svg><span>Full screen</span></button></div>
+      <div class="ctl">
+        <button id="b-play" aria-label="Pause the motion"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button>
+        <button id="b-reset" aria-label="Reset the view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v4.5h4.5"/></svg></button>
+        <span class="drag" id="drag">Drag to rotate</span>
+        <label for="pull" id="spread" hidden>Explode<input id="pull" type="range" min="0" max="100" value="0"><output id="pct" for="pull">0%</output></label>
+      </div>
+      </div>
+      <div class="slide" data-for="arm" data-tab="Video" data-pic="video"><video src="media/arm-demo.mp4" poster="media/arm-demo.jpg" controls muted loop playsinline preload="none" aria-label="The arm picks up a small blue servo with its gripper, swings over and drops it into a box, driven by a gamepad"></video></div>
+      <div class="slide" data-for="arm" data-tab="Photo" data-pic="photo"><img src="photos/arm.jpg" loading="lazy" alt="The finished arm on a desk, 3D-printed in black and orange"></div>
+      <div class="slide" data-for="arm" data-tab="Drawing" data-pic="drawing"><button class="sheet" aria-label="Zoom the drawing in or out"><img src="photos/arm-drawing.png" loading="lazy" alt="SolidWorks exploded view drawing of the arm with 21 numbered parts and a parts list"></button><span class="hint">Tap the drawing to zoom</span></div>
+      <div class="slide" data-for="gearbox" data-tab="Video" data-pic="video"><video src="media/gearbox-demo.mp4" poster="media/gearbox-demo.jpg" controls muted loop playsinline preload="none" aria-label="The finished gearbox running on a desk, with its white output hub turning slowly"></video></div>
+      <div class="slide" data-for="gearbox" data-tab="Photo" data-pic="photo"><img src="photos/gearbox.jpg" loading="lazy" alt="The finished 3D-printed gearbox from the front, with orange planet gears visible through the white cover"></div>
+      <div class="slide" data-for="gearbox" data-tab="Drawing" data-pic="drawing"><button class="sheet" aria-label="Zoom the drawing in or out"><img src="photos/gearbox-drawing.png" loading="lazy" alt="SolidWorks exploded view drawing of the gearbox with 14 numbered parts and a parts list"></button><span class="hint">Tap the drawing to zoom</span></div>
+      <div class="slide" data-for="rover" data-tab="Video" data-pic="video"><video src="media/rover-demo.mp4" poster="media/rover-demo.jpg" controls muted loop playsinline preload="none" aria-label="The cardboard rover sits on a sandy sheet and unfolds three paper fan solar panels, one after another"></video></div>
+      <div class="slide" data-for="rover" data-tab="Photo" data-pic="photo"><img src="photos/rover.jpg" loading="lazy" alt="The rover held in hand with its three origami fan panels fully open"></div>
+      <div class="slide" data-for="rover" data-tab="Inside" data-pic="inside"><img src="photos/rover-inside.jpg" loading="lazy" alt="The rover with its lid off, showing folded paper panels around the wiring, batteries and breadboard"></div>
+      </div>
+      <button class="go" id="b-prev" aria-label="Previous view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="go" id="b-next" aria-label="Next view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div class="tabs" id="tabs" role="tablist" aria-label="Views"></div>
+    </div>
+    <div class="info">
+      <button class="x" id="b-close" aria-label="Close" autofocus><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <div class="about" id="about-arm">
+      <span class="mono">Robotics</span>
+      <h3>Wirelessly Teleoperated 6-DOF Robotic Arm</h3>
+      <p class="soft">Individual Project, Kingston, ON<br>June 2026 – July 2026</p>
+      <ul class="pts"><li>Built a 3D-printed, servo-driven arm controlled by an ESP32</li><li>Developed wireless control of all six joints by mini-arm (ESP-NOW), then by Bluetooth gamepad</li></ul>
+      <ul class="tags"><li>ESP32</li><li>ESP-NOW</li><li>SolidWorks</li><li>3D printing</li></ul>
+      </div>
+      <div class="about" id="about-gearbox" hidden>
+      <span class="mono">Mechanisms</span>
+      <h3>Two-Stage Planetary Gearbox</h3>
+      <p class="soft">16:1 reduction, driven by a NEMA 17 stepper motor</p>
+      <ul class="pts"><li>Two planetary stages at 4:1 each, for 16:1 overall</li><li>Each stage runs an 18-tooth sun and three 18-tooth planets inside one shared 54-tooth ring gear</li><li>Planets ride on 623ZZ bearings, and a 6810ZZ bearing (50 × 65 × 7 mm) carries the output</li></ul>
+      <ul class="tags"><li>SolidWorks</li><li>3D printing</li><li>NEMA 17</li></ul>
+      </div>
+      <div class="about" id="about-rover" hidden>
+      <span class="mono">Hackathon</span>
+      <h3>NASA Ottawa Hardware Hackathon</h3>
+      <p class="soft">3rd Place – 36 hour competition</p>
+      <ul class="pts"><li>Built a rover with a deployable origami solar panel array which retracts when a dust storm is detected</li></ul>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<script>
+{ // Page: highlight the current tab, open and close the project
+  const $=i=>document.getElementById(i), tabs=[...document.querySelectorAll('nav a')], secs=tabs.map(a=>$(a.hash.slice(1)));
+  const mark=()=>{let k=0;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.4)k=i});if(innerHeight+scrollY>document.documentElement.scrollHeight-4)k=secs.length-1;tabs.forEach((a,i)=>a.classList.toggle('on',i===k))};
+  addEventListener('scroll',mark,{passive:true});addEventListener('resize',mark);mark();
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{ // The floating models. Each .json file holds the SolidWorks parts and how far each one moves when pulled apart.
+const $=i=>document.getElementById(i), T=window.THREE, pop=$('pop'), big=$('big'), pull=$('pull');
+const COL={g:0x484c55,o:0xf0691f,k:0x1f2126,s:0xb0b6bf,w:0xb4b5b7,b:0x98a1ae,a:0xa4a9b1,y:0xd9a441}, METAL={s:1,b:1,a:1,y:1};
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches, views={};
+let open=null,tab=0;
+const bytes=(s,A)=>{const b=atob(s),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return new A(u.buffer)};
+// Smooth shading on curves, hard shading on corners
+function shade(P,I){
+  const n=I.length/3,F=new Float32Array(n*3),at=new Map(),pos=new Float32Array(I.length*3),nor=new Float32Array(I.length*3);
+  for(let t=0;t<n;t++){const[a,b,c]=[I[t*3]*3,I[t*3+1]*3,I[t*3+2]*3],x=P[b]-P[a],y=P[b+1]-P[a+1],z=P[b+2]-P[a+2],u=P[c]-P[a],v=P[c+1]-P[a+1],w=P[c+2]-P[a+2];
+    F[t*3]=y*w-z*v;F[t*3+1]=z*u-x*w;F[t*3+2]=x*v-y*u;for(const k of[a,b,c])(at.get(k)||at.set(k,[]).get(k)).push(t*3)}
+  for(let i=0;i<I.length;i++){const k=I[i]*3,f=(i/3|0)*3,l=Math.hypot(F[f],F[f+1],F[f+2])||1;let x=0,y=0,z=0;
+    for(const g of at.get(k)){const m=Math.hypot(F[g],F[g+1],F[g+2])||1;if((F[f]*F[g]+F[f+1]*F[g+1]+F[f+2]*F[g+2])/(l*m)>.8){x+=F[g];y+=F[g+1];z+=F[g+2]}}
+    const m=Math.hypot(x,y,z)||1;pos.set([P[k],P[k+1],P[k+2]],i*3);nor.set([x/m,y/m,z/m],i*3)}
+  const G=new T.BufferGeometry();G.setAttribute('position',new T.BufferAttribute(pos,3));G.setAttribute('normal',new T.BufferAttribute(nor,3));return G}
+
+async function model(card,file,HOME,PITCH,ZOOM){
+  const small=card.querySelector('.stage'),load=card.querySelector('.load');
+  // Opened straight from a folder, browsers block fetch, so the same data is read from the .js copy instead
+  const D=location.protocol==='file:'?await new Promise((ok,no)=>{const t=document.createElement('script');t.src=file.replace('.json','.js');t.onload=()=>ok(window.MODEL[file]);t.onerror=no;document.head.append(t)}):await (await fetch(file)).json();
+  const R=new T.WebGLRenderer({antialias:true,alpha:true,powerPreference:'high-performance'});R.outputEncoding=T.sRGBEncoding;R.setPixelRatio(Math.min(devicePixelRatio,2));
+  const S=new T.Scene(),C=new T.PerspectiveCamera(26,1,60,6000),spin=new T.Group(),body=new T.Group();S.add(spin);spin.add(body);
+  S.add(new T.HemisphereLight(0xe8edf7,0x2c3038,.72));
+  const L=(c,p,x,y,z)=>{const l=new T.DirectionalLight(c,p);l.position.set(x,y,z);S.add(l)};L(0xffffff,1.05,3,5,6);L(0xffb48a,.5,-6,2,-3);L(0xcfe0ff,.35,-3,1,6);
+  const mats={},mat=k=>mats[k]||(mats[k]=new T.MeshStandardMaterial({color:new T.Color(COL[k]).convertSRGBToLinear(),roughness:METAL[k]?.36:.58,metalness:METAL[k]?.3:.08}));
+  const build=g=>{const q=bytes(g.p,Uint16Array),P=new Float32Array(q.length);for(let i=0;i<q.length;i++)P[i]=(q[i]-32767)/65534*D.scale;const I=bytes(g.i,Uint16Array);if(!g.n)return shade(P,I);
+    const G=new T.BufferGeometry();G.setAttribute('position',new T.BufferAttribute(P,3));G.setAttribute('normal',new T.BufferAttribute(bytes(g.n,Int8Array),3,true));G.setIndex(new T.BufferAttribute(I,1));return G};
+  const geos=D.geos.map(build),GEARS=D.parts.some(p=>p.spin);
+  // at, q: position and rotation in the arm. off: pulled-apart offset. s,u,v: where the part sits along and around the gearbox axis. w: turns around the axis per motor turn. spin: turns on its own centre.
+  const parts=D.parts.map(p=>{
+    const m=new T.Mesh(geos[p.g],mat(p.mat)),o={m,p,off:p.at?new T.Vector3(...p.off):new T.Vector3(p.off,0,0),at:p.at?new T.Vector3(...p.at):new T.Vector3(p.s,p.u,p.v)};
+    m.name=p.name;body.add(m);m.position.copy(o.at);if(p.q)m.quaternion.set(...p.q);else m.rotation.x=p.rot*Math.PI/180;m.updateMatrixWorld(true);o.box=new T.Box3().setFromObject(m);return o});
+  // Soft shadow on the floor
+  const cv=document.createElement('canvas');cv.width=cv.height=128;const x=cv.getContext('2d'),gr=x.createRadialGradient(64,64,4,64,64,64);gr.addColorStop(0,'rgba(0,0,0,.75)');gr.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=gr;x.fillRect(0,0,128,128);
+  const floor=new T.Group();S.add(floor);
+  const sh=new T.Mesh(new T.PlaneGeometry(2.3,2.3),new T.MeshBasicMaterial({map:new T.CanvasTexture(cv),transparent:true,depthWrite:false}));sh.rotation.x=-Math.PI/2;floor.add(sh);
+  // vy, vp: speed left over from a drag. rest: when the slow turn may start again
+  const V={yaw:HOME,pitch:PITCH,run:!still,want:0,vy:0,vp:0,held:false,rest:0,
+    tilt(p){V.pitch=Math.max(-.7,Math.min(1.45,p))},
+    calm(){V.pitch=PITCH;V.want=V.vy=V.vp=V.rest=0;V.held=false;V.run=!still},reset(){V.yaw=HOME;V.calm()}};
+  const axis=D.claw&&new T.Vector3(...D.claw.axis),swing=new T.Quaternion(),tmp=new T.Vector3();
+  let room=1,apart=0,auto=still?0:1,life=auto,turn=0,grip=0,seen=true,last=0;const box=new T.Box3(),b2=new T.Box3(),mid=new T.Vector3(),sz=new T.Vector3();
+  V.place=()=>{const host=open===V?big:small;if(R.domElement.parentNode!==host)host.appendChild(R.domElement);
+    const w=host.clientWidth,h=host.clientHeight;if(w&&h){R.setSize(w,h,false);C.aspect=w/h;const p=host===big?62:0,q=p&&pop.classList.contains('full')?84:0;room=h/(h-p-q);if(p)C.setViewOffset(w,h,0,(q-p)/2,w,h);else C.clearViewOffset();C.updateProjectionMatrix()}};
+  function frame(t){
+    requestAnimationFrame(frame);const dt=Math.min(.05,(t-last)/1000);last=t;if(open?open!==V||tab:!seen)return;
+    if(!V.held){V.yaw+=V.vy*dt;V.tilt(V.pitch+V.vp*dt);const k=Math.exp(-dt*2.6);V.vy*=k;V.vp*=k*k}
+    if(open!==V&&!V.held&&t>V.rest)V.pitch+=(PITCH-V.pitch)*Math.min(1,dt*1.5);
+    auto+=((V.run&&!V.held&&t>V.rest?1:0)-auto)*Math.min(1,dt*(V.held?20:2));life+=((V.run?1:0)-life)*Math.min(1,dt*4);
+    if(V.run){turn+=dt*5;grip+=dt;
+      if(GEARS&&V.want>.05){const g=-.5+.28*Math.sin(t/2600),k=Math.PI*2;V.yaw+=(((g-V.yaw)%k+k*1.5)%k-k/2)*Math.min(1,dt*2.2)*auto} // pulled apart: sway side-on so every part stays in view
+      else V.yaw+=dt*.32*auto}
+    apart+=(V.want-apart)*Math.min(1,dt*6);
+    // Claw demo: open for a moment, close, hold, open. It eases off as the arm is pulled apart.
+    const g=grip%8,ease=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)},shut=D.claw?D.claw.close*(ease((g-1)/2.7)-ease((g-4.6)/2.7))*(1-Math.min(1,apart*4)):0;
+    box.makeEmpty();
+    for(const{m,p,off,at,box:b}of parts){
+      m.position.copy(at).addScaledVector(off,apart);box.union(b2.copy(b).translate(mid.copy(off).multiplyScalar(apart)));
+      if(p.mv){ // gears and links swing about their pivot (c); claws slide along the same arc (a) without tilting
+        swing.setFromAxisAngle(axis,p.mv.s*shut);
+        if(p.mv.c){tmp.set(...p.mv.c);m.position.sub(tmp).addScaledVector(off,-apart).applyQuaternion(swing).add(tmp).addScaledVector(off,apart);m.quaternion.set(...p.q).premultiply(swing)}
+        else{tmp.set(...p.mv.a);m.position.sub(tmp).add(tmp.applyQuaternion(swing))}}
+      if(p.spin){const a=turn*p.w,c=Math.cos(a),s=Math.sin(a);m.position.y=c*p.u-s*p.v;m.position.z=s*p.u+c*p.v;m.rotation.x=(p.rot||0)*Math.PI/180+turn*p.spin}}
+    box.getCenter(mid);box.getSize(sz);body.position.copy(mid).negate();
+    const bob=Math.sin(t/1100)*sz.y*.022*life;spin.position.y=bob+sz.y*.03;spin.rotation.y=V.yaw;
+    const r=Math.hypot(sz.x,sz.z)/2,v=Math.tan(C.fov*Math.PI/360),d=Math.max((sz.y*.5+r*.3)/v,r*1.1/(v*C.aspect))*.94*room*(ZOOM-(GEARS?apart*.18:0))+r*.45,a=V.pitch;
+    C.position.set(0,Math.sin(a)*d,Math.cos(a)*d);C.lookAt(0,-sz.y*.09,0);
+    floor.position.y=-sz.y*.55;floor.scale.setScalar(r*.8);sh.material.opacity=.9-bob/sz.y*8;
+    R.render(S,C)}
+  views[card.dataset.model]=V;V.place();new ResizeObserver(V.place).observe(small);
+  new IntersectionObserver(e=>seen=e[0].isIntersecting).observe(small);
+  load.remove();if(pop.open&&pop.dataset.model===card.dataset.model)show(card.dataset.model);requestAnimationFrame(frame)}
+
+// The pop-up, shared by every project
+const icon={true:'<path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/>',false:'<path d="M7 4.5v15l12-7.5z"/>'};
+function play(v){if(open)open.run=v;$('b-play').firstElementChild.innerHTML=icon[v];$('b-play').setAttribute('aria-label',v?'Pause the motion':'Start the motion')}
+// Solid or exploded. The slider sets how far the parts spread
+function spread(n){pull.value=n;$('pct').textContent=n+'%';if(open)open.want=n/100}
+function apart(on){$('b-solid').setAttribute('aria-pressed',!on);$('b-apart').setAttribute('aria-pressed',on);$('spread').hidden=!on;$('drag').hidden=on;spread(on?100:0)}
+// Full screen: the real thing where the browser allows it, otherwise the model fills the window
+function full(on){pop.classList.toggle('full',on);const b=$('b-full');b.setAttribute('aria-label',on?'Exit full screen':'Full screen');b.lastElementChild.textContent=on?'Exit full screen':'Full screen';
+  b.querySelector('path').setAttribute('d',on?'M20 10h-6V4M14 10l7-7M4 14h6v6M10 14l-7 7':'M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7');
+  if(on){const v=$('view');if(v.requestFullscreen)v.requestFullscreen().catch(()=>{})}else if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})}
+$('b-full').onclick=()=>full(!pop.classList.contains('full'));
+document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&pop.classList.contains('full'))full(false)});
+pop.oncancel=e=>{if(e.target===pop&&pop.classList.contains('full')){e.preventDefault();full(false)}}; // Esc leaves full screen first
+function reset(){if(open){open.reset();play(open.run);apart(!$('spread').hidden)}}
+function show(k){pop.dataset.model=k;for(const a of document.querySelectorAll('.about'))a.hidden=a.id!=='about-'+k;
+  pop.setAttribute('aria-label',$('about-'+k).querySelector('h3').textContent);if(!pop.open)pop.showModal();
+  const was=open;open=views[k]||null;if(was&&was!==open){was.calm();was.place()}setTabs(k);if(open){open.calm();apart(false);play(open.run);open.place()}}
+$('b-close').onclick=()=>pop.close();
+pop.onclick=e=>{if(e.target===pop)pop.close()};
+pop.onclose=()=>{if(pop.open)return;full(false);const v=open;open=null;tab=0;film();if(v){v.calm();v.place()}};
+// Tabs and arrows: the views sit side by side in a scroller, so swiping works too
+const reel=$('reel'),tabs=$('tabs'),prev=$('b-prev'),next=$('b-next');let slides=[];
+const badge={video:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>'};
+function film(){for(const v of reel.querySelectorAll('video')){if(pop.open&&slides[tab]&&slides[tab].contains(v)){if(!still)v.play().catch(()=>{})}else v.pause()}}
+function mark(i){tab=i;[...tabs.children].forEach((b,n)=>{b.setAttribute('aria-selected',n===i);b.tabIndex=n===i?0:-1});
+  slides.forEach((s,n)=>s.inert=n!==i);prev.disabled=!i;next.disabled=i===slides.length-1;film()}
+function go(i,jump){i=Math.max(0,Math.min(slides.length-1,i));mark(i);reel.scrollTo({left:i*reel.getBoundingClientRect().width,behavior:jump||still?'instant':'smooth'})}
+function setTabs(k){
+  for(const s of reel.children)s.hidden=!s.dataset.for.split(' ').includes(k);
+  for(const z of reel.querySelectorAll('.in'))z.classList.remove('in');
+  slides=[...reel.children].filter(s=>!s.hidden);tabs.textContent='';
+  if(slides.length>1)slides.forEach((s,i)=>{const b=document.createElement('button');b.setAttribute('role','tab');b.innerHTML=`<span class="pic"><img src="photos/thumbs/${k}-${s.dataset.pic}.jpg" alt="">${badge[s.dataset.pic]||''}</span>${s.dataset.tab}`;b.onclick=()=>go(i);tabs.append(b)});
+  go(0,true)}
+prev.onclick=()=>go(tab-1);next.onclick=()=>go(tab+1);
+tabs.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();go(tab+d);tabs.children[tab].focus()}};
+let settle;reel.onscroll=()=>{clearTimeout(settle);settle=setTimeout(()=>{const i=Math.round(reel.scrollLeft/reel.clientWidth);if(pop.open&&i!==tab&&slides[i])mark(i)},120)};
+new ResizeObserver(()=>{if(pop.open)reel.scrollTo({left:tab*reel.getBoundingClientRect().width,behavior:'instant'})}).observe(reel);
+for(const z of reel.querySelectorAll('.sheet'))z.onclick=e=>{ // zoom to the spot that was tapped
+  const i=z.firstElementChild,b=i.getBoundingClientRect(),f=Math.min(b.width/i.naturalWidth,b.height/i.naturalHeight),x=e.detail?(e.clientX-b.left-(b.width-i.naturalWidth*f)/2)/f:0,y=e.detail?(e.clientY-b.top-(b.height-i.naturalHeight*f)/2)/f:0;
+  const k=1289/i.naturalWidth;if(z.classList.toggle('in'))z.scrollTo(x*k-z.clientWidth/2,y*k-z.clientHeight/2)};
+// Press and drag to turn a model, on its card or in the pop-up. A press that hardly moves counts as a click.
+function grab(el,area,view){let v=null,x=0,y=0,t=0,x0=0,y0=0,moved=false;
+  el.addEventListener('pointerdown',e=>{const b=area.getBoundingClientRect();if(e.button||!(v=view())||e.clientY>b.bottom){v=null;return}
+    x=x0=e.clientX;y=y0=e.clientY;t=e.timeStamp;moved=false;el.setPointerCapture(e.pointerId)});
+  el.addEventListener('pointermove',e=>{if(!v)return;
+    if(!moved){if(Math.hypot(e.clientX-x0,e.clientY-y0)<5)return;moved=v.held=true;v.vy=v.vp=0;x=e.clientX;y=e.clientY;t=e.timeStamp;return}
+    const k=5.6/Math.min(area.clientWidth,area.clientHeight),dx=(e.clientX-x)*k,dy=(e.clientY-y)*k*.8,dt=Math.max(.004,(e.timeStamp-t)/1000);
+    v.yaw+=dx;v.tilt(v.pitch+dy);v.vy+=(dx/dt-v.vy)*.4;v.vp+=(dy/dt-v.vp)*.4;x=e.clientX;y=e.clientY;t=e.timeStamp});
+  // Let go: it keeps spinning, slows down, then goes back to its slow turn
+  const drop=e=>{if(!v)return;const w=v;v=null;if(!moved)return;w.held=false;w.rest=performance.now()+2500;el.dataset.drag=1;setTimeout(()=>delete el.dataset.drag,60);
+    if(still||e.type!=='pointerup'||e.timeStamp-t>80)w.vy=w.vp=0;else{w.vy=Math.max(-9,Math.min(9,w.vy));w.vp=Math.max(-4,Math.min(4,w.vp))}};
+  for(const n of['pointerup','pointercancel','lostpointercapture'])el.addEventListener(n,drop)}
+grab(big,big,()=>open);
+big.onkeydown=e=>{const k={ArrowLeft:-1,ArrowRight:1}[e.key];if(k&&open){if(still)open.yaw+=k*.2;else open.vy=k*1.6;open.rest=performance.now()+2500;e.preventDefault()}};
+$('b-play').onclick=()=>open&&play(!open.run);$('b-reset').onclick=reset;pull.oninput=()=>spread(+pull.value);$('b-solid').onclick=()=>apart(false);$('b-apart').onclick=()=>apart(true);
+new ResizeObserver(()=>open&&open.place()).observe(big);
+
+// file, starting angle, camera height, distance
+const MODELS={arm:['arm.json',-.62,.2,1],gearbox:['gearbox.json',-1.12,.3,1.18]};
+for(const card of document.querySelectorAll('.card')){
+  card.onclick=()=>{if(!card.dataset.drag)show(card.dataset.model)};
+  if(!MODELS[card.dataset.model]){ // no 3D model: the card plays its clip while it is on screen
+    const v=card.querySelector('video');if(v&&!still)new IntersectionObserver(e=>e[0].isIntersecting?v.play().catch(()=>{}):v.pause()).observe(v);continue}
+  card.classList.add('spins');grab(card,card.querySelector('.stage'),()=>views[card.dataset.model]);
+  model(card,...MODELS[card.dataset.model]).catch(e=>{console.error(e);card.querySelector('.load').textContent='The 3D model could not load in this browser.'})}
+}
+</script>
+</body>
+</html>
