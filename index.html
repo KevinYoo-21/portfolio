@@ -44,7 +44,7 @@ nav a.on{color:var(--ink);border-color:var(--hot)}
 </style>
 <header><div class="wrap">
   <a class="brand" href="#home">Kevin Yoo <span>Portfolio</span></a>
-  <nav aria-label="Sections"><a href="#home" class="on">Home</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#awards">Awards</a><a href="#education">Education</a></nav>
+  <nav aria-label="Sections"><a href="#home" class="on">Home</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#awards">Awards</a><a href="#education">Education</a></nav>
 </div></header>
 
 <main>
@@ -256,6 +256,25 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
 .reach small{display:block;color:var(--soft);font-size:15px}.reach b{font-weight:500;overflow-wrap:anywhere}
 @media(max-width:720px){.edu{grid-template-columns:44px minmax(0,1fr);gap:4px 14px}.edu>.ico{grid-row:1/5}}
 </style>
+<style>
+#skills{background:var(--panel)}#awards{background:var(--bg)}#education{background:var(--panel)}
+.skills{margin-top:36px;border-top:1px solid var(--line)}
+.skills>div{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:12px 32px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.skills h3{font-size:20px;line-height:1.3;letter-spacing:-.01em}
+.skills .tags li{background:var(--card);font-size:16px;padding:5px 13px}
+@media(max-width:720px){.skills>div{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){nav a[href="#home"]{display:none}}
+</style>
+<section id="skills"><div class="wrap">
+  <h2>Technical Skills<i>.</i></h2>
+  <div class="skills">
+    <div><h3>CAD &amp; Simulation</h3><ul class="tags"><li>SolidWorks</li><li>SolidWorks Simulation (FEA)</li><li>Onshape</li><li>KiCad</li></ul></div>
+    <div><h3>Fabrication &amp; Testing</h3><ul class="tags"><li>3D printing (FDM)</li><li>Soldering</li><li>Mechanical assembly</li><li>Underwater sealing</li><li>Leak testing</li></ul></div>
+    <div><h3>Programming</h3><ul class="tags"><li>C++</li><li>Python</li><li>MATLAB</li><li>Linux</li></ul></div>
+    <div><h3>Electronics &amp; Embedded</h3><ul class="tags"><li>ESP32</li><li>Arduino</li><li>Raspberry Pi</li><li>Jetson Orin NX</li><li>Hall-effect sensors</li><li>Servo &amp; stepper motors</li><li>Motor drivers</li><li>I²C</li><li>ESP-NOW</li></ul></div>
+    <div><h3>Systems &amp; Robotics</h3><ul class="tags"><li>Systems integration</li><li>Mass budgeting</li><li>Test planning</li><li>Forward kinematics</li></ul></div>
+  </div>
+</div></section>
 <section id="awards"><div class="wrap">
   <h2>Awards &amp; Honours<i>.</i></h2>
   <div class="wins">
